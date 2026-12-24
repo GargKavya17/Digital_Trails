@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320">
+<defs><linearGradient id="bg"><stop stop-color="#090e22"/><stop offset="1" stop-color="#312062"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#bfaaff" opacity=".1" fill="none"/></pattern></defs>
+<rect width="1080" height="320" rx="18" fill="url(#bg)"/><rect width="1080" height="320" fill="url(#g)"/>
+<g font-family="monospace" fill="#72e7e2" font-size="17"><text x="54" y="65" letter-spacing="3">DFIR   /   CASE FILE 01</text>
+<text x="50" y="160" fill="white" font-family="sans-serif" font-weight="bold" font-size="80">Digital Trails</text>
+<text x="55" y="211" fill="#d5caff" font-size="22">NIST CFReDS  /  Hacking Case</text>
+<text x="55" y="273">WINDOWS XP   +   AUTOPSY   +   PREFETCH</text>
+<g fill="none" stroke="#a99bff"><circle cx="860" cy="150" r="116"/><circle cx="860" cy="150" r="103" stroke-dasharray="2 9" stroke-width="6"/><path d="M860 34A116 116 0 0 1 928 244" stroke="#72e7e2" stroke-width="7"/></g>
+<text x="860" y="166" text-anchor="middle" font-size="68" fill="white">24s</text><text x="860" y="196" text-anchor="middle" font-size="13" letter-spacing="2">PREFETCH GAP</text></g></svg>
